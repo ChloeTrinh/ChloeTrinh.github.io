@@ -146,29 +146,29 @@
 
     // ✏️ Your look. Every setting is in the guide; anything you leave out keeps its default.
     // Find yours in playground.html, press "Copy my settings", and paste over this whole block.
-    const look = {
-      preset: "dusk", // or "moonlight", or "daylight"
-      water: {
-        lightAmount: 2.9,
-        hazeAmount: 0.18,
-        swell: 0.65,
-        sparkleAmount: 0.9,
-      },
-      ripples: {
-        fade: 0.972,
-      },
-      koi: {
-        types: ["kohaku", "sanke", "showa", "ember", "platinum", "rose", "sky"],
-        size: 0.28,
-        count: 10,
-      },
-      pads: {
-        count: 10,
-      },
-      petals: {
-        count: 23,
-      },
-    };
+   const look = {
+  preset: "dusk",
+  koi: {
+    types: ["kohaku", "sanke", "showa", "ember", "platinum", "rose", "sky", "blush"],
+    count: 11,
+    speed: [34, 62],
+    wiggle: 1.2,
+    size: 0.27,
+  },
+  pads: {
+    count: 9,
+  },
+  petals: {
+    count: 25,
+  },
+  water: {
+    glowAmount: 1.1,
+    lightAmount: 4.1,
+    hazeAmount: 0.34,
+    sparkleAmount: 1.4,
+    swell: 1.8,
+  },
+};
 
     KoiPond.create(document.getElementById("pond"), { ...look, links });
   </script>
