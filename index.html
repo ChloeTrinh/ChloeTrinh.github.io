@@ -10,18 +10,17 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #fff5f8;
-    --card: #fffcfd;
-    --ink: #3d2630;
-    --muted: #765763;
-    --accent: #b03a63;
-    --pink: #f6a9c1;
-    --pink-hover: #f291b0;
-    --peach: #fbd9e4;
-    --honey: #fde9f0;
-    --line: #f5d3de;
+    --bg: #fdf6ee;
+    --card: #fffdfa;
+    --ink: #3b2a22;
+    --muted: #715a4e;
+    --accent: #a8482a;
+    --accent-dark: #86371f;
+    --peach: #fbe4d3;
+    --honey: #fcefcb;
+    --line: #f0dccb;
     --radius: 22px;
-    --shadow: 0 8px 24px rgba(150, 60, 95, .09);
+    --shadow: 0 8px 24px rgba(122, 68, 40, .09);
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; }
@@ -42,7 +41,7 @@
     height: 5px;
     margin-top: .5rem;
     border-radius: 5px;
-    background: var(--pink);
+    background: var(--accent);
   }
   h3 { font-size: 1.15rem; }
   .wrap { max-width: 920px; margin: 0 auto; padding: 0 20px; }
@@ -80,12 +79,12 @@
     margin-top: 1.25rem;
     padding: .8rem 1.9rem;
     border-radius: 999px;
-    background: var(--pink);
-    color: var(--ink);
+    background: var(--accent);
+    color: #fff;
     font-weight: 700;
     text-decoration: none;
   }
-  .btn:hover { background: var(--pink-hover); }
+  .btn:hover { background: var(--accent-dark); }
   .btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
 
   /* Highlights */
